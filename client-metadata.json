@@ -1,0 +1,14 @@
+{
+  "client_id": "https://raw.githack.com/EliGadielGonzalez/aguaflow-mcp/main/client-metadata.json",
+  "client_name": "AguaFlow MCP",
+  "redirect_uris": [
+    "http://127.0.0.1:8787/oauth/callback",
+    "http://localhost:8787/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid",
+  "software_id": "aguaflow",
+  "software_version": "0.1.0"
+}
