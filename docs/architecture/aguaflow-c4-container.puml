@@ -1,0 +1,56 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+
+LAYOUT_LEFT_RIGHT()
+
+title AguaFlow — diagrama C4 de contenedores
+
+AddElementTag("piloto", $bgColor="#FDF2E3", $fontColor="#5A3A00", $borderColor="#F2994A", $legendText="piloto / brief\nno verificado en ramas públicas")
+AddRelTag("piloto", $textColor="#9A5B00", $lineColor="#F2994A", $lineStyle=DashedLine(), $legendText="flujo MCP en piloto/brief")
+AddRelTag("compartir", $textColor="#666666", $lineColor="#999999", $lineStyle=DashedLine(), $legendText="invitación fuera de la app")
+
+Person(organizer, "Solicitante / organizadora", "Crea el pedido e invita vecinos.")
+Person(neighbor, "Vecino cooperante", "Define litros, acepta, paga y confirma su hogar.")
+Person(provider, "Dueño / proveedor de pipa", "Configura oferta y acepta la misma versión.")
+Person(driver, "Repartidor", "Registra litros y evidencia por casa.")
+
+System_Boundary(aguaflow, "AguaFlow") {
+  Container(spa, "Aplicación Web", "React 19 · TypeScript · Vite · Tailwind · Leaflet", "SPA por rol: mapa, pedido, invitación, reparto, fondeo, entrega y liquidación.")
+  Container(api, "API AguaFlow", "Python 3.12 · Flask 3 · Gunicorn · Docker en Render", "REST /api: auth, pedidos, negociación, pagos, flota/rastreo, entregas y entrevista.")
+  ContainerDb(db, "PostgreSQL", "PostgreSQL 16 · Neon", "Pedidos, miembros, versiones de acuerdo, pagos idempotentes, evidencias y ratings.")
+  Container(mcp_metadata, "Documento metadata MCP", "JSON estático · repo aguaflow-mcp · raw.githack", "client_id como URL y redirect_uris OAuth en localhost:8787.")
+  Container(mcp_bridge, "Puente Tangem MCP", "Node.js local · 127.0.0.1:8790", "Prepara solicitudes y espera autorización QR de la app/tarjeta Tangem. Descrito en el brief; no está en las ramas públicas revisadas.", $tags="piloto")
+}
+
+System_Ext(clerk, "Clerk", "Login/onboarding y emisión de JWT; la API valida contra JWKS.")
+System_Ext(gemini, "Google Gemini", "Interpreta pedidos y entrevistas; reescribe explicaciones con respaldo determinista.")
+System_Ext(osm, "OpenStreetMap", "Mosaicos de mapa sin llave de API.")
+System_Ext(walletconnect, "Reown / WalletConnect", "Conecta wallets EVM desde el navegador.")
+System_Ext(tangem, "Tangem app + tarjeta", "La persona firma en su tarjeta; AguaFlow no ve llaves.")
+System_Ext(evm, "Red EVM de prueba", "Sepolia por defecto; ejecuta la transacción.")
+System_Ext(evm_rpc, "RPC EVM", "Consulta recibos y transacciones para validar tx_hash.")
+Rel(organizer, spa, "Crea y gestiona pedidos", "HTTPS")
+Rel(neighbor, spa, "Se une, acepta y paga su parte", "HTTPS")
+Rel(provider, spa, "Entrevista, oferta y aceptación", "HTTPS")
+Rel(driver, spa, "Registra entregas y evidencia", "HTTPS")
+Rel(organizer, neighbor, "Comparte enlace de invitación", "WhatsApp / copia manual", $tags="compartir")
+
+Rel(spa, clerk, "Inicia sesión y obtiene token", "OIDC / HTTPS")
+Rel(api, clerk, "Valida JWT", "JWKS / HTTPS")
+Rel(spa, api, "Pedidos, aceptación, pagos, entregas", "REST JSON · Bearer JWT o X-User-Id demo")
+Rel(api, db, "Lee y escribe transacciones", "SQL · psycopg")
+Rel(api, gemini, "Prompts de extracción y entrevista", "HTTPS")
+Rel(spa, osm, "Descarga mosaicos", "HTTPS")
+
+Rel(spa, walletconnect, "Abre conexión de wallet", "Reown AppKit")
+Rel(walletconnect, tangem, "Solicitud de firma", "QR / WalletConnect")
+Rel(tangem, evm, "Transacción firmada", "EVM · Sepolia")
+Rel(api, evm_rpc, "Verifica tx_hash y destinatario", "JSON-RPC · opcional TANGEM_VERIFY=1")
+
+Rel(spa, mcp_bridge, "Pago Tangem MCP", "HTTP local · sandbox/piloto", $tags="piloto")
+Rel(mcp_bridge, tangem, "QR/autorización y lectura de balance", "Tangem MCP", $tags="piloto")
+Rel(mcp_bridge, mcp_metadata, "Referencia metadata OAuth", "client_id URL", $tags="piloto")
+
+SHOW_LEGEND()
+@enduml
