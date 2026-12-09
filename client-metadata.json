@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githack.com/EliGadielGonzalez/aguaflow-mcp/main/client-metadata.json",
+  "client_id": "https://raw.githack.com/EliGadielGonzalez/aguaflow-mcp/master/client-metadata.json",
   "client_name": "AguaFlow MCP",
   "redirect_uris": [
     "http://127.0.0.1:8787/oauth/callback",
