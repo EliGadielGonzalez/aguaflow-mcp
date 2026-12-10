@@ -1,138 +1,137 @@
 1
-00:00:00,300 --> 00:00:03,200
+00:00:00,300 --> 00:00:03,600
 En la Ciudad de México,
 llenar la cisterna no siempre
 
 2
-00:00:03,200 --> 00:00:06,000
+00:00:03,600 --> 00:00:06,700
 depende de la llave.
 Depende de una pipa.
 
 3
-00:00:06,000 --> 00:00:09,000
+00:00:06,700 --> 00:00:10,100
 Y pedirla puede ser una lotería:
 precio incierto,
 
 4
-00:00:09,000 --> 00:00:12,300
+00:00:10,100 --> 00:00:13,500
 horarios que se caen
 y vecinos sin coordinarse.
 
 5
-00:00:13,000 --> 00:00:15,800
+00:00:14,100 --> 00:00:17,200
 AguaFlow convierte ese caos
 en un acuerdo claro.
 
 6
-00:00:15,800 --> 00:00:19,300
+00:00:17,200 --> 00:00:20,600
 Un hogar pide, los vecinos se suman
 con sus litros
 
 7
-00:00:19,300 --> 00:00:22,700
+00:00:20,600 --> 00:00:23,800
 y un agente negocia
 con piperos de la zona.
 
 8
-00:00:22,700 --> 00:00:25,800
+00:00:23,800 --> 00:00:26,550
 Cada casa acepta
 y paga solo su parte.
 
 9
-00:00:26,500 --> 00:00:30,500
+00:00:27,200 --> 00:00:30,200
 Lupita describe lo que necesita
 en lenguaje natural.
 
 10
-00:00:30,500 --> 00:00:34,500
+00:00:30,200 --> 00:00:33,400
 El agente arma la ficha
 y revisa los datos con ella
 
 11
-00:00:34,500 --> 00:00:38,500
-después genera el link
+00:00:33,400 --> 00:00:36,700
+y genera el link
 para invitar a su calle.
 
 12
-00:00:47,500 --> 00:00:51,500
+00:00:43,200 --> 00:00:46,600
 Ariana se suma
 con dos mil quinientos litros.
 
 13
-00:00:51,500 --> 00:00:55,500
+00:00:46,600 --> 00:00:50,200
 El reparto queda visible para las dos:
 cinco mil litros,
 
 14
-00:00:55,500 --> 00:00:59,500
+00:00:50,200 --> 00:00:53,700
 mil pesos en total,
 quinientos pesos por hogar.
 
 15
-00:01:06,500 --> 00:01:10,500
+00:00:57,200 --> 00:01:00,200
 El agente negocia
 sin comprometer el dinero.
 
 16
-00:01:10,500 --> 00:01:14,500
+00:01:00,200 --> 00:01:03,400
 Proveedor y compradores aceptan
 exactamente la misma versión:
 
 17
-00:01:14,500 --> 00:01:18,500
+00:01:03,400 --> 00:01:06,300
 precio, litros y horario.
 
 18
-00:01:22,500 --> 00:01:26,000
+00:01:12,200 --> 00:01:14,700
 Don Carlos acepta el pedido
 
 19
-00:01:26,000 --> 00:01:29,500
+00:01:14,700 --> 00:01:17,700
 y la pipa queda habilitada
 cuando el grupo completa el fondeo.
 
 20
-00:01:30,500 --> 00:01:34,000
+00:01:20,200 --> 00:01:23,200
 El pago es exclusivamente Tangem.
 
 21
-00:01:34,000 --> 00:01:38,000
+00:01:23,200 --> 00:01:26,800
 La firma ocurre en tu tarjeta;
-AguaFlow nunca ve tus llaves.
+el MCP solo prepara y lee la solicitud.
 
 22
-00:01:38,000 --> 00:01:42,500
-El MCP solo prepara
-y lee la solicitud.
+00:01:26,800 --> 00:01:29,200
+AguaFlow nunca ve tus llaves.
 
 23
-00:01:42,500 --> 00:01:45,000
-Estado sandbox:
-no representa dinero real.
+00:01:29,200 --> 00:01:35,700
+En esta grabación, el estado es sandbox
+y no representa dinero real.
 
 24
-00:01:45,500 --> 00:01:48,500
+00:01:37,200 --> 00:01:40,200
 La entrega se registra por hogar
 con evidencia.
 
 25
-00:01:48,500 --> 00:01:52,000
+00:01:40,200 --> 00:01:42,900
 Cada familia confirma
 solo su parte
 
 26
-00:01:52,000 --> 00:01:54,000
+00:01:42,900 --> 00:01:45,400
 y la liquidación se calcula por partida.
 
 27
-00:01:54,500 --> 00:01:57,000
+00:01:52,200 --> 00:01:55,200
 Menos incertidumbre.
 Menos viajes a medias.
 
 28
-00:01:57,000 --> 00:01:59,500
+00:01:55,200 --> 00:01:58,200
 Más agua para tu colonia.
 
 29
-00:01:59,500 --> 00:02:02,500
+00:01:58,200 --> 00:02:01,600
 AguaFlow: únete al piloto.
