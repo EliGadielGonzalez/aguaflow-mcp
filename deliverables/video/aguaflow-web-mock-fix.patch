@@ -1,0 +1,13 @@
+diff --git a/Frontend/src/api.ts b/Frontend/src/api.ts
+index 413c188..bb24fd9 100644
+--- a/Frontend/src/api.ts
++++ b/Frontend/src/api.ts
+@@ -744,7 +744,7 @@ async function mockApi<T>(path: string, opts: ApiRequestOptions): Promise<T> {
+     if (!order) throw new ApiError(404, 'Pedido no encontrado.')
+ 
+     const totalLiters = order.members.reduce((sum, m) => sum + m.liters, 0) || order.liters
+-    const minViable = Math.round((totalLiters / 1000) * 190) // 5,000L => $950 ($475 c/u)
++    const minViable = Math.round((totalLiters / 1000) * 200) // demo hackathon: 5,000L => $1,000 ($500 c/u)
+ 
+     if (order.max_budget < minViable) {
+       const log: LogEntry[] = [

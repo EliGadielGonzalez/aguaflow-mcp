@@ -1,0 +1,6 @@
+Music: "AguaFlow Hackathon Bed" — original procedural instrumental created for this video in this session.
+Composer/author: Devin (Cognition AI) for the AguaFlow hackathon team.
+License: Creative Commons Zero (CC0 1.0 Universal), public domain dedication. No third-party samples, loops, vocals or recordings used.
+License text: https://creativecommons.org/publicdomain/zero/1.0/legalcode (full text saved in cc0-1.0-legalcode.txt)
+Incorporated in: aguaflow-demo-2min.mp4 (original procedural music bed generated for this deliverable)
+Font: Plus Jakarta Sans, SIL Open Font License 1.1, downloaded from google/fonts (used only for rendered titles/subtitles); full license saved in plus-jakarta-sans-OFL.txt.
