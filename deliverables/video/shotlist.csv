@@ -1,0 +1,10 @@
+scene,start,end,duration_s,source,visual,action_or_state,callout,lower_third,notes
+hook,0:00,0:13.8,13.8,generated,"Cisterna casi vacía, pipa y retícula sutil de colonias","Fade-in y zoom suave","Pedir agua puede ser una lotería",,"Sin stock ni cifras no verificadas"
+solution,0:13.8,0:26.8,13.0,generated,"Tres pasos en tarjetas SaaS","Pedido, vecinos, negociación y pago por hogar","1 pedir · 2 sumarse · 3 pagar su parte",,"Motion graphic propio"
+create_order,0:26.8,0:42.8,16.0,product_capture,"/pedido/nuevo y detalle del pedido","Lupita escribe, agente interpreta, confirma ficha y genera invitación","5,000 L · máx. $1,000 MXN","Lupita · organizadora","URL local ocultada"
+neighbor_join,0:42.8,0:56.8,14.0,product_capture,"Invitación y tabla de reparto","Ariana reserva 2,500 L; se muestran montos","2,500 L · $500 por hogar","Ariana · vecina","Datos demo del brief"
+negotiation,0:56.8,1:11.8,15.0,product_capture,"Log del agente y oferta","Pipas del Valle acepta total; compradores aceptan misma versión","misma versión v1 · precio · litros · horario",,"Sin frames en blanco"
+provider_accept,1:11.8,1:19.8,8.0,product_capture,"Panel proveedor","Don Carlos acepta pedido","pedido aceptado","Don Carlos · proveedor",""
+tangem_sandbox,1:19.8,1:36.8,17.0,generated,"Tarjeta Tangem sandbox y fondeo demo","Esperando autorización; explicación de firma en tarjeta; confirmación demo visible","SANDBOX · esperando autorización",,"Placeholder honesto: no hay MCP autenticado en remoto"
+delivery_settlement,1:36.8,1:51.8,15.0,product_capture,"Entrega por casa, evidencia, confirmación y liquidación","Entrega registrada; hogares confirman; liquidación visible","entrega por hogar · liquidación por partida",,"Foto generada como evidencia demo"
+end_card,1:51.8,2:02.0,10.2,generated,"Logo AguaFlow y QR","Cierre con llamado al piloto y fade-out","Únete al piloto",,"QR verificado al repositorio"
